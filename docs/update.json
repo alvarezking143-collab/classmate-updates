@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "versionCode": 1,
+  "apkUrl": "",
+  "sha256": "",
+  "fileSize": 0,
+  "releaseDate": "2026-11-19",
+  "changelog": [
+    "Initial ClassMate release"
+  ],
+  "minimumSupportedVersion": 1,
+  "forceUpdate": false
+}
