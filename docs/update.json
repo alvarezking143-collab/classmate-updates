@@ -2,6 +2,8 @@
   "version": "1.0.2",
   "versionCode": 3,
   "apkUrl": "https://github.com/alvarezking143-collab/classmate-updates/releases/download/v1.0.2/ClassMate-v1.0.2.apk",
+  "sha256": "3a68d45d6b3c11ae7e96f06ac7cc4c42d55a0e27d0f3a8fd72d1318117e7f754",
+  "fileSize": 68810693,
   "releaseDate": "2026-12-20",
   "releaseNotes": "• Smart Quick Add Phase 3 UI: Root-level Quick Add FAB on Home, Schedule, and Deadlines tabs\n• Enhanced offline Quick Add dialog with editable preview chips, subject autocomplete, and contextual warnings\n• Light & dark mode refinements, reduced-motion support, and compact viewport layout fixes",
   "changelog": "• Smart Quick Add Phase 3 UI: Root-level Quick Add FAB on Home, Schedule, and Deadlines tabs\n• Enhanced offline Quick Add dialog with editable preview chips, subject autocomplete, and contextual warnings\n• Light & dark mode refinements, reduced-motion support, and compact viewport layout fixes",
@@ -11,7 +13,5 @@
   "mandatory": false,
   "packageId": "com.example.classmate_reminder",
   "signingCertSha256": "d4c74c0746657001d8e9f0244684d11ad35a339a7f23f4a9d65dce9964feee4b",
-  "sha256": "3a68d45d6b3c11ae7e96f06ac7cc4c42d55a0e27d0f3a8fd72d1318117e7f754",
-  "fileSize": 68810693,
   "signature": "iWTvL9zjdy6k8FsgVnabHDoTvaH5Po7ouXm0zzvCAm3oQfboSgp8R1delhfrYNGU/7UDQlKp5DWB9ENVuMsQf+biafPTRWz70Yf7vbV3R3YlmRwOORjcj5VwvQcJvHcEum8nKVigLYLOdM0SSIS2Mh/ZxQnHyCjysH9KRWrtN2V6gBh9AVqzxNvg05nEtkVwUJpgvQn7rttMbUzOpiE0FxkcysGxuPJOSDNQURlAx9ITOIIlpFcY2tHGGFtSSOlWrADAh4QiRYFuQZ9CWgXDfmmt2piEajcWHajLaAgfR5UrPIO7rSjEjAg0HXB0Kv//naF+tJ6yNIfkHkZ8+WEKGA=="
 }
