@@ -1,35 +1,35 @@
 {
-  "version": "1.0.3",
-  "versionCode": 4,
-  "apkUrl": "https://github.com/alvarezking143-collab/classmate-updates/releases/download/v1.0.3/ClassMate-v1.0.3-universal.apk",
+  "version": "1.0.4",
+  "versionCode": 5,
+  "apkUrl": "https://github.com/alvarezking143-collab/classmate-updates/releases/download/v1.0.4/ClassMate-v1.0.4-universal.apk",
   "releaseDate": "2026-12-20",
-  "releaseNotes": "• Per-ABI APK distribution support (arm64-v8a, armeabi-v7a, x86_64) for ~64% smaller downloads\n• Dual-signed manifest verification (signatureV2 + legacy universal fallback)\n• In-place upgrade compatibility and security hardening",
-  "changelog": "• Per-ABI APK distribution support (arm64-v8a, armeabi-v7a, x86_64) for ~64% smaller downloads\n• Dual-signed manifest verification (signatureV2 + legacy universal fallback)\n• In-place upgrade compatibility and security hardening",
+  "releaseNotes": "• Added Forgot Password option on the Groups Sign In screen\n• Pre-fills email from the login form with editable input and 45s resend cooldown\n• Integrated Firebase Authentication password reset with safe enumeration-resistant messaging",
+  "changelog": "• Added Forgot Password option on the Groups Sign In screen\n• Pre-fills email from the login form with editable input and 45s resend cooldown\n• Integrated Firebase Authentication password reset with safe enumeration-resistant messaging",
   "minimumSupportedVersion": "1.0.0",
   "minimumSupportedVersionCode": 1,
   "forceUpdate": false,
   "mandatory": false,
   "packageId": "com.example.classmate_reminder",
   "signingCertSha256": "d4c74c0746657001d8e9f0244684d11ad35a339a7f23f4a9d65dce9964feee4b",
-  "sha256": "96a6734babbf7d390e36d2a2771fe95bb92ef4957e682dbce2ae4219dac09d16",
-  "fileSize": 68843457,
+  "sha256": "ecba7f482afd88df5e185620d694a8f2263211d39fb25cd648c7978d2e6cd02d",
+  "fileSize": 68859917,
   "abiVariants": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/alvarezking143-collab/classmate-updates/releases/download/v1.0.3/ClassMate-v1.0.3-arm64-v8a.apk",
-      "sha256": "440c1bbdbbd16e3a392dd3a2598a08f90d64df06a59c202516dda42101fae3a2",
-      "fileSize": 25467779
+      "apkUrl": "https://github.com/alvarezking143-collab/classmate-updates/releases/download/v1.0.4/ClassMate-v1.0.4-arm64-v8a.apk",
+      "sha256": "6bd7ce396e521aed86694c1e9abdc9e68009066413ddfe84ffc632a8b158c2b5",
+      "fileSize": 25467855
     },
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/alvarezking143-collab/classmate-updates/releases/download/v1.0.3/ClassMate-v1.0.3-armeabi-v7a.apk",
-      "sha256": "7fc9bbdad3b4954ce432696102612e3e8ff37d4af2c474f5544d90451357f8ca",
-      "fileSize": 23628415
+      "apkUrl": "https://github.com/alvarezking143-collab/classmate-updates/releases/download/v1.0.4/ClassMate-v1.0.4-armeabi-v7a.apk",
+      "sha256": "54e110f7a4db972912c014d474c3c83bbdd2c5c65647d9b1b75803b72f16a36d",
+      "fileSize": 23644875
     },
     "x86_64": {
-      "apkUrl": "https://github.com/alvarezking143-collab/classmate-updates/releases/download/v1.0.3/ClassMate-v1.0.3-x86_64.apk",
-      "sha256": "91741bbb448c5bfa1a0786f450081a07f6b000a25ea5749c6eeb70f9071b8794",
-      "fileSize": 26899799
+      "apkUrl": "https://github.com/alvarezking143-collab/classmate-updates/releases/download/v1.0.4/ClassMate-v1.0.4-x86_64.apk",
+      "sha256": "99f417967e1e4b554a30668f4a99cb0b2734777cf7f9138d94475e542b4c908d",
+      "fileSize": 26899875
     }
   },
-  "signature": "TMCDUNSVqSVYkIEVlwUJLTg13O3MPqtNw7bcCadz2hwfFyozxwgJH9wSN+Z9L9FaR14w2mZDFD9gB2M1NJVYOPTPN5ENtx2WpR1bMLORlVEk6+wP+meGcOXj/aV1hIzihcO+C4UpBADofFCqpTIVl7LKVznYcrpVhZx2BZ2Cu7fAQdAbpUF42DuLrRHLyRy+7IEnZcApvjIbFf1qjM7D4aJos/d2f/+Xev1Km7MH4jnFflKirbhfgV3jISxl9ren5HBoXgmPWwwI064gZWGmXsaGiDD8WjRPJh9oJGkMnIqa7658bsjgtA/xkD7sNSTCB/7yLL1B4tT8ZEYCvB3qsg==",
-  "signatureV2": "aKwG4EDAzE5Se96PFV959mz5W9QTYqYWQuwr9r9zPvQAiP9YUBhzgiDEK3Ff6LLmxM5JezH/uUFig0cvy4zy/P9oTIpJER0WsW7lh7e1gyRay+9rmhZ9jzbrbvgIiNRlkUA6FKBm4wQYm/i0bHxtR//BRsKAtMRdUd5x3ihy+0/thKsPcqoyzkSaSKkoqj89es/6ap/bturj3iiGPjMNkxZtnWriQqgw99UkRAgXV+Vgf/cNWPcIyqCVR7FmNTACRTg3Zv0USyv5RI1yldIae9b0zymg2pWwlOe9x0Leiy/iQZ7J3jlzvy7WVHJ06VIbGE7QEa9nv18WPOxgSJDX4w=="
+  "signature": "NPqAaGv6KfCBB5jsn88D57ZEtkBh3q00GZ1bE8wjQz2UgdvT/pvIqpibHMgD2+YnL1XwnIdqv+iZZeHiJ7znxWErp413hYwDIGHlDdNkZFCD9efS4l8hfZhkeCYV/bJXhRetFxr45wI/76hkEAOgqYJsjiWKIWwhmMmGf6SbsiDbNTK73nC5SWJa16aksF/NcWM0PnhNr2GnS8FSaDWCwucVtsAXkqwFHFs3ji2Q5wVJssUCUlwK7rNaILZUTAWeA3glkdRfbGq5JjjZuO1+yrsXeWLTJzlyQOsj8dixJAzZkd7bOBzoS28nrBIZKHrAbaZvUwhoEFEeQl4kXe2Nwg==",
+  "signatureV2": "DLI043frsaL2TV319pOIs6rJgj3OUybXGtEzWrPMAwLhdhXoVT2CWSxW1MCeXRGkC4GqS72Sdr1OCLOi6oSAZjbgz7rjgqd48xutfYGgNM9Q7H4eYt+Q7EFb8L781Hd0SZGAPu4zfZI1yOJ4J+IefCZmnjZHe3QSeNzp9+7SzSE3pHw+N/p2zkFbcTntO7on0hvtY3LMAyPXjUMCvPgw7ghsIrNmBcnAAOpG4yxGzOIIkOom+5S+IMcaELb5oiUmyO5V7p3/bV4GgYtFByyq8/jsQNpFIqc9nlvERd8SPBt6F/6ouE4IcSkNl5uv716Mcd4pcsNqB9vlX7g7UpXeiA=="
 }
