@@ -1,17 +1,35 @@
 {
-  "version": "1.0.2",
-  "versionCode": 3,
-  "apkUrl": "https://github.com/alvarezking143-collab/classmate-updates/releases/download/v1.0.2/ClassMate-v1.0.2.apk",
-  "sha256": "3a68d45d6b3c11ae7e96f06ac7cc4c42d55a0e27d0f3a8fd72d1318117e7f754",
-  "fileSize": 68810693,
+  "version": "1.0.3",
+  "versionCode": 4,
+  "apkUrl": "https://github.com/alvarezking143-collab/classmate-updates/releases/download/v1.0.3/ClassMate-v1.0.3-universal.apk",
   "releaseDate": "2026-12-20",
-  "releaseNotes": "• Smart Quick Add Phase 3 UI: Root-level Quick Add FAB on Home, Schedule, and Deadlines tabs\n• Enhanced offline Quick Add dialog with editable preview chips, subject autocomplete, and contextual warnings\n• Light & dark mode refinements, reduced-motion support, and compact viewport layout fixes",
-  "changelog": "• Smart Quick Add Phase 3 UI: Root-level Quick Add FAB on Home, Schedule, and Deadlines tabs\n• Enhanced offline Quick Add dialog with editable preview chips, subject autocomplete, and contextual warnings\n• Light & dark mode refinements, reduced-motion support, and compact viewport layout fixes",
+  "releaseNotes": "• Per-ABI APK distribution support (arm64-v8a, armeabi-v7a, x86_64) for ~64% smaller downloads\n• Dual-signed manifest verification (signatureV2 + legacy universal fallback)\n• In-place upgrade compatibility and security hardening",
+  "changelog": "• Per-ABI APK distribution support (arm64-v8a, armeabi-v7a, x86_64) for ~64% smaller downloads\n• Dual-signed manifest verification (signatureV2 + legacy universal fallback)\n• In-place upgrade compatibility and security hardening",
   "minimumSupportedVersion": "1.0.0",
   "minimumSupportedVersionCode": 1,
   "forceUpdate": false,
   "mandatory": false,
   "packageId": "com.example.classmate_reminder",
   "signingCertSha256": "d4c74c0746657001d8e9f0244684d11ad35a339a7f23f4a9d65dce9964feee4b",
-  "signature": "iWTvL9zjdy6k8FsgVnabHDoTvaH5Po7ouXm0zzvCAm3oQfboSgp8R1delhfrYNGU/7UDQlKp5DWB9ENVuMsQf+biafPTRWz70Yf7vbV3R3YlmRwOORjcj5VwvQcJvHcEum8nKVigLYLOdM0SSIS2Mh/ZxQnHyCjysH9KRWrtN2V6gBh9AVqzxNvg05nEtkVwUJpgvQn7rttMbUzOpiE0FxkcysGxuPJOSDNQURlAx9ITOIIlpFcY2tHGGFtSSOlWrADAh4QiRYFuQZ9CWgXDfmmt2piEajcWHajLaAgfR5UrPIO7rSjEjAg0HXB0Kv//naF+tJ6yNIfkHkZ8+WEKGA=="
+  "sha256": "96a6734babbf7d390e36d2a2771fe95bb92ef4957e682dbce2ae4219dac09d16",
+  "fileSize": 68843457,
+  "abiVariants": {
+    "arm64-v8a": {
+      "apkUrl": "https://github.com/alvarezking143-collab/classmate-updates/releases/download/v1.0.3/ClassMate-v1.0.3-arm64-v8a.apk",
+      "sha256": "440c1bbdbbd16e3a392dd3a2598a08f90d64df06a59c202516dda42101fae3a2",
+      "fileSize": 25467779
+    },
+    "armeabi-v7a": {
+      "apkUrl": "https://github.com/alvarezking143-collab/classmate-updates/releases/download/v1.0.3/ClassMate-v1.0.3-armeabi-v7a.apk",
+      "sha256": "7fc9bbdad3b4954ce432696102612e3e8ff37d4af2c474f5544d90451357f8ca",
+      "fileSize": 23628415
+    },
+    "x86_64": {
+      "apkUrl": "https://github.com/alvarezking143-collab/classmate-updates/releases/download/v1.0.3/ClassMate-v1.0.3-x86_64.apk",
+      "sha256": "91741bbb448c5bfa1a0786f450081a07f6b000a25ea5749c6eeb70f9071b8794",
+      "fileSize": 26899799
+    }
+  },
+  "signature": "TMCDUNSVqSVYkIEVlwUJLTg13O3MPqtNw7bcCadz2hwfFyozxwgJH9wSN+Z9L9FaR14w2mZDFD9gB2M1NJVYOPTPN5ENtx2WpR1bMLORlVEk6+wP+meGcOXj/aV1hIzihcO+C4UpBADofFCqpTIVl7LKVznYcrpVhZx2BZ2Cu7fAQdAbpUF42DuLrRHLyRy+7IEnZcApvjIbFf1qjM7D4aJos/d2f/+Xev1Km7MH4jnFflKirbhfgV3jISxl9ren5HBoXgmPWwwI064gZWGmXsaGiDD8WjRPJh9oJGkMnIqa7658bsjgtA/xkD7sNSTCB/7yLL1B4tT8ZEYCvB3qsg==",
+  "signatureV2": "aKwG4EDAzE5Se96PFV959mz5W9QTYqYWQuwr9r9zPvQAiP9YUBhzgiDEK3Ff6LLmxM5JezH/uUFig0cvy4zy/P9oTIpJER0WsW7lh7e1gyRay+9rmhZ9jzbrbvgIiNRlkUA6FKBm4wQYm/i0bHxtR//BRsKAtMRdUd5x3ihy+0/thKsPcqoyzkSaSKkoqj89es/6ap/bturj3iiGPjMNkxZtnWriQqgw99UkRAgXV+Vgf/cNWPcIyqCVR7FmNTACRTg3Zv0USyv5RI1yldIae9b0zymg2pWwlOe9x0Leiy/iQZ7J3jlzvy7WVHJ06VIbGE7QEa9nv18WPOxgSJDX4w=="
 }
